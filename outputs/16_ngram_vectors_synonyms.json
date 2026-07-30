@@ -1,0 +1,40 @@
+{
+  "results": [
+    {
+      "pair": [
+        "car",
+        "automobile"
+      ],
+      "ngram_cooccurrence_similarity": 0.16666666666666669
+    },
+    {
+      "pair": [
+        "buy",
+        "purchase"
+      ],
+      "ngram_cooccurrence_similarity": 0.33333333333333337
+    },
+    {
+      "pair": [
+        "big",
+        "large"
+      ],
+      "ngram_cooccurrence_similarity": 0.5000000000000001
+    },
+    {
+      "pair": [
+        "happy",
+        "glad"
+      ],
+      "ngram_cooccurrence_similarity": 0.0
+    },
+    {
+      "pair": [
+        "start",
+        "begin"
+      ],
+      "ngram_cooccurrence_similarity": 0.0
+    }
+  ],
+  "average": 0.20000000000000004
+}

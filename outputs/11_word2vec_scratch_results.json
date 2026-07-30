@@ -1,0 +1,116 @@
+{
+  "vocab_size": 360,
+  "nearest_neighbors_bank": [
+    [
+      "muddy",
+      0.9400085010104953
+    ],
+    [
+      "central",
+      0.9385640552466611
+    ],
+    [
+      "quietly",
+      0.927465800593781
+    ],
+    [
+      "along",
+      0.926403109238794
+    ],
+    [
+      "often",
+      0.9182496339682015
+    ]
+  ],
+  "nearest_neighbors_model": [
+    [
+      "transformerv",
+      0.8346889922340005
+    ],
+    [
+      "baselinecnn",
+      0.8292975530428887
+    ],
+    [
+      "hrs",
+      0.8282736004975373
+    ],
+    [
+      "time",
+      0.827672761836095
+    ],
+    [
+      "training",
+      0.7989354624793873
+    ]
+  ],
+  "synonym_similarities": [
+    {
+      "pair": [
+        "car",
+        "automobile"
+      ],
+      "word2vec_scratch_similarity": 0.5648424157146357
+    },
+    {
+      "pair": [
+        "buy",
+        "purchase"
+      ],
+      "word2vec_scratch_similarity": 0.831676780038546
+    },
+    {
+      "pair": [
+        "big",
+        "large"
+      ],
+      "word2vec_scratch_similarity": 0.8627062217018676
+    },
+    {
+      "pair": [
+        "happy",
+        "glad"
+      ],
+      "word2vec_scratch_similarity": 0.43907032155203307
+    },
+    {
+      "pair": [
+        "start",
+        "begin"
+      ],
+      "word2vec_scratch_similarity": 0.23954364925403215
+    }
+  ],
+  "analogy_accuracy_model_protein": [
+    [
+      "highlighted",
+      0.8295664557501178
+    ],
+    [
+      "heads",
+      0.791592762407533
+    ],
+    [
+      "structures",
+      0.7763670018105409
+    ],
+    [
+      "attention",
+      0.763290182148784
+    ],
+    [
+      "sequences",
+      0.7363218893007502
+    ]
+  ],
+  "bank_vector_preview": [
+    0.3980939109932865,
+    1.0030315836606216,
+    0.3479740999137261,
+    -0.019354914185152797,
+    -0.28489022986537343,
+    0.3763666351058369,
+    0.07487281943209628,
+    0.4684168450733353
+  ]
+}

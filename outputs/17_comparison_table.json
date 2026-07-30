@@ -1,0 +1,60 @@
+{
+  "synonym_rows": [
+    {
+      "pair": [
+        "car",
+        "automobile"
+      ],
+      "tfidf": 0.061,
+      "ngram": 0.16666666666666669,
+      "word2vec": 0.565,
+      "transformer": 0.7840350270271301
+    },
+    {
+      "pair": [
+        "buy",
+        "purchase"
+      ],
+      "tfidf": 0.061,
+      "ngram": 0.33333333333333337,
+      "word2vec": 0.832,
+      "transformer": 0.69688880443573
+    },
+    {
+      "pair": [
+        "big",
+        "large"
+      ],
+      "tfidf": 0.185,
+      "ngram": 0.5000000000000001,
+      "word2vec": 0.863,
+      "transformer": 0.7801065444946289
+    },
+    {
+      "pair": [
+        "happy",
+        "glad"
+      ],
+      "tfidf": 0.054,
+      "ngram": 0.0,
+      "word2vec": 0.439,
+      "transformer": 0.7577502131462097
+    },
+    {
+      "pair": [
+        "start",
+        "begin"
+      ],
+      "tfidf": 0.135,
+      "ngram": 0.0,
+      "word2vec": 0.24,
+      "transformer": 0.7021273374557495
+    }
+  ],
+  "polysemy_row": {
+    "tfidf": 1.0,
+    "ngram": 1.0,
+    "word2vec": 1.0,
+    "transformer": 0.3653130829334259
+  }
+}

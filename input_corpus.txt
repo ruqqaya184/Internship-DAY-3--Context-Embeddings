@@ -1,0 +1,65 @@
+### DOMAIN: NEWS | SOURCE: https://www.bbc.com/news (placeholder sample) ###
+
+-- paragraphs --
+<p>The central bank raised interest rates by 0.25% on Tuesday, its 5th hike this year, in a move that surprised 62% of analysts polled by Reuters.</p>
+Officials said the decision was aimed at curbing inflation, which climbed to 4.8% in March 2026 &mdash; well above the 2% target.
+"We are committed to price stability," the governor told reporters, adding that <b>further tightening</b> could not be ruled out.
+Markets reacted sharply: the FTSE 100 fell by 1.3 points and the dollar strengthened against a basket of 6 major currencies.
+Critics argue the policy risks pushing the economy into a recession by Q3 2026, with unemployment already at 4.1%.
+
+-- tables --
+Month: January 2026, Inflation Rate: 4.2%, Interest Rate: 5.00%
+Month: February 2026, Inflation Rate: 4.5%, Interest Rate: 5.00%
+Month: March 2026, Inflation Rate: 4.8%, Interest Rate: 5.25%
+
+-- images --
+[IMAGE] Chart showing UK inflation rising steadily from 2.1% to 4.8% between 2024 and 2026
+[CAPTION] Figure 1: Interest rate decisions over the last 12 months
+
+
+### DOMAIN: SCIENCE | SOURCE: https://www.sciencedaily.com/... (placeholder sample) ###
+
+-- paragraphs --
+<p>Researchers at a leading university have developed a new deep-learning model that predicts protein folding structures with 94.7% accuracy.</p>
+The study, published on 12 March 2026 in a peer-reviewed journal, analyzed over 200,000 protein sequences using a transformer-based architecture.
+"This could accelerate drug discovery by years," said the lead scientist, noting that traditional lab methods can take *18-24 months* per protein.
+The team trained the model on 3 separate GPU clusters for approximately 480 hours, consuming roughly 12,000 kWh of energy.
+Independent replication attempts by 2 other labs have so far confirmed ~91% of the original results.
+
+-- tables --
+Model: BaselineCNN, Accuracy: 78.2%, Training Time (hrs): 120
+Model: TransformerV1, Accuracy: 89.5%, Training Time (hrs): 310
+Model: TransformerV2, Accuracy: 94.7%, Training Time (hrs): 480
+
+-- images --
+[IMAGE] Diagram of a transformer neural network with attention heads highlighted
+[CAPTION] Figure 2: Model accuracy improved by 16.5 percentage points across three architecture generations
+
+
+### DOMAIN: DIALOGUE | SOURCE: https://en.wikiquote.org/... (placeholder sample) ###
+
+-- paragraphs --
+MARK: You're not gonna know how to dress yourself in 2 years.
+ERICA: You're going to be a very successful computer person. But you're gonna go through life thinking that girls don't like you because you're a nerd, and I want you to know, from the bottom of my heart, that that won't be true. It'll be because you're an ###hole.
+MARK: I was going for the coding thing, not the ivy league thing... though I guess they're not mutually exclusive.
+ERICA: I have to go study.
+MARK: No you don't! You don't have exams til like the 12th of December, that's like 3-1/2 weeks away!
+ERICA: Wow, you keep 692 friends on Facebook and you still know when my exams are?
+
+-- images --
+[IMAGE] Two students sitting at a table in a dim campus bar, mid conversation
+[CAPTION] Scene 1: The opening dialogue between Mark and Erica
+
+### DOMAIN: SYNONYM_DEMO | SOURCE: added for Day 2 synonym/paraphrase analysis ###
+
+-- paragraphs --
+She wanted to buy a new car before the winter, so she visited three dealerships to compare prices.
+He decided to purchase a reliable automobile that would handle long highway drives without breaking down.
+The company plans to start a new project next month once the budget is approved by the board.
+The team will begin development as soon as the requirements document is finalized and signed off.
+It was a big decision for the family, one that would change their financial future significantly.
+Choosing to relocate was a large decision that affected every member of the household equally.
+She felt happy when she received the acceptance letter from the university she had dreamed about.
+He was glad to hear that his research paper had finally been accepted for publication.
+They sat quietly on the bank of the river, watching the water drift past the old stone bridge.
+Fishermen often gather along the muddy bank near the river bend early in the morning to fish.

@@ -1,0 +1,63 @@
+{
+  "bigram": {
+    "vocab_size": 362,
+    "unique_contexts": 361,
+    "example_context": [
+      "bank"
+    ],
+    "top5_next_words": [
+      [
+        "of",
+        0.005479452054794521
+      ],
+      [
+        "near",
+        0.005479452054794521
+      ],
+      [
+        "raised",
+        0.005479452054794521
+      ],
+      [
+        "which",
+        0.0027397260273972603
+      ],
+      [
+        "pushing",
+        0.0027397260273972603
+      ]
+    ],
+    "generated_sample": "i deep still heads conversation consuming next university they're adding demo day deep research placeholder visited q over very governor"
+  },
+  "trigram": {
+    "vocab_size": 362,
+    "unique_contexts": 552,
+    "example_context": [
+      "central",
+      "bank"
+    ],
+    "top5_next_words": [
+      [
+        "raised",
+        0.005509641873278237
+      ],
+      [
+        "which",
+        0.0027548209366391185
+      ],
+      [
+        "pushing",
+        0.0027548209366391185
+      ],
+      [
+        "governor",
+        0.0027548209366391185
+      ],
+      [
+        "accepted",
+        0.0027548209366391185
+      ]
+    ],
+    "generated_sample": "highway fell analysis generations strengthened model december company original life automobile results be keep publication take confirmed target recession equally"
+  }
+}
